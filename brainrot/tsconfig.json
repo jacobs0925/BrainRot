@@ -1,0 +1,30 @@
+{
+    "compilerOptions": {
+        // File Layout
+        "outDir": "./dist", // compiled JS goes here
+        // Environment Settings
+        "module": "nodenext", // ESM for Node
+        "target": "esnext",
+        "moduleResolution": "NodeNext",
+        "types": [
+            "node"
+        ], // Node.js types
+        // Other Outputs
+        "sourceMap": true,
+        "declaration": true,
+        "declarationMap": true,
+        // Stricter Typechecking Options
+        "noUncheckedIndexedAccess": true,
+        "exactOptionalPropertyTypes": true,
+        "esModuleInterop": true,
+        // Recommended Options
+        "strict": true,
+        "isolatedModules": true,
+        "noUncheckedSideEffectImports": true,
+        "moduleDetection": "force",
+        "skipLibCheck": true
+    },
+    "include": [
+        "index.ts"
+    ] // your TS file(s) in root
+}
